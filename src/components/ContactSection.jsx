@@ -24,9 +24,9 @@ export const ContactSection = () => {
     emailjs
       .sendForm(
         "service_aa19a3u", // ✅ Your Service ID
-        "template_xxxxxx", // ⚡ Replace with your Template ID
+        "template_hfrjmv6", // ⚡ Replace with your Template ID
         e.target,
-        "YOUR_PUBLIC_KEY"  // 🔑 Replace with your Public Key from EmailJS
+        "GI0axmsuswQIwEmDu"  // 🔑 Replace with your Public Key from EmailJS
       )
       .then(
         (result) => {
