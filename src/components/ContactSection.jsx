@@ -26,7 +26,7 @@ export const ContactSection = () => {
         "service_aa19a3u", // ✅ Your Service ID
         "template_hfrjmv6", // ⚡ Replace with your Template ID
         e.target,
-        "GI0axmsuswQIwEmDu"  // 🔑 Replace with your Public Key from EmailJS
+        "GI0axmsuswQIwEmDu"  // 🔑 Rep Public Key from EmailJS
       )
       .then(
         (result) => {
