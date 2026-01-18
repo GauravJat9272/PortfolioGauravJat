@@ -3,32 +3,32 @@ import { ArrowRight, ExternalLink, Github } from "lucide-react";
 const projects = [
   {
     id: 1,
-    title: "Ai Chat Assistant",
-    description: "AI Chat Assistant – An AI-based chatbot application that provides real-time, context-aware responses using NLP and OpenAI API with a clean and interactive UI.",
+    title: "Food Ordering Website",
+    description: " A full-stack food ordering platform with cart, checkout, and admin dashboard.",
     image: "/projects/project1.png",
-    tags: ["React", "TailwindCSS"],
-    demoUrl: "https://react-ai-tool-swart.vercel.app/",
-    githubUrl: "https://github.com/GauravJat9272/react-ai-tool",
+    tags: ["React", "CSS","Node.js","MongoDB"],
+    demoUrl: "https://food-order-frontend-delta.vercel.app",
+    githubUrl: "https://github.com/GauravJat9272/FoodOrder-frontend",
   },
   {
     id: 2,
-    title: "Orbit Analytics Dashboard",
+    title: "AI-Resume-Builder",
     description:
-      "Interactive analytics dashboard with data visualization and filtering capabilities.",
+      "Developed an AI-powered resume builder using React, Node.js, and MongoDB for creating professional resumes.",
     image: "/projects/project2.png",
-    tags: ["TypeScript", "Next.js"],
-    demoUrl: "#",
-    githubUrl: "#",
+    tags: ["React", "Node.js" , "MongoDB", "TailwindCSS"],
+    demoUrl: "https://ai-resume-builder-igy8h8ni6-gjaat9272-gmailcoms-projects.vercel.app/",
+    githubUrl: "https://github.com/GauravJat9272/Ai-resume-builder",
   },
   {
     id: 3,
-    title: "E-commerce Platform",
+    title: "PortFolio Website",
     description:
-      "Full-featured e-commerce platform with user authentication and payment processing.",
+      "Full-featured Portfolio  , There All About Me ! .",
     image: "/projects/project3.png",
-    tags: ["React", "Node.js", "Stripe"],
-    demoUrl: "#",
-    githubUrl: "#",
+    tags: ["React"],
+    demoUrl: "https://portfolio-of-me-zeta.vercel.app",
+    githubUrl: "https://github.com/GauravJat9272/PortfolioGauravJat",
   },
 ];
 

@@ -11,7 +11,7 @@ import {
 import { cn } from "../lib/utils";
 import { useToast } from "../hooks/use-toast";
 import { useState } from "react";
-import emailjs from "emailjs-com"; // 👈 EmailJS import
+import emailjs from "emailjs-com"; //  EmailJS import
 
 export const ContactSection = () => {
   const { toast } = useToast();
@@ -23,10 +23,10 @@ export const ContactSection = () => {
 
     emailjs
       .sendForm(
-        "service_aa19a3u", // ✅ Your Service ID
+        "service_aa19a3u", // Your Service ID
         "template_hfrjmv6", // ⚡ Replace with your Template ID
         e.target,
-        "GI0axmsuswQIwEmDu"  // 🔑 Rep Public Key from EmailJS
+        "GI0axmsuswQIwEmDu"  //  Rep Public Key from EmailJS
       )
       .then(
         (result) => {
@@ -36,7 +36,7 @@ export const ContactSection = () => {
               "Thank you for your message. I'll get back to you soon.",
           });
           setIsSubmitting(false);
-          e.target.reset(); // ✅ Form clear after send
+          e.target.reset(); // Form clear after send
         },
         (error) => {
           toast({
