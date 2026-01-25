@@ -11,6 +11,7 @@ const projects = [
     githubUrl: "https://github.com/GauravJat9272/FoodOrder-frontend",
   },
   {
+    
     id: 2,
     title: "AI-Resume-Builder",
     description:
